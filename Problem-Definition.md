@@ -11,8 +11,7 @@ A general store needs a dry fruit separating machine. According to its size and 
 |3.Should the machine be user friendly| Yes | Objective |
 |4.How much machine can cost| Try to make it within Rs 3000| Constraints |
 |5.What other features are expected| it does not make any noise | Function |
-|6.Should the machine be user friendly| Yes | Objective |
-|7.Does it sense damaged piece| Yes | Function|
+|6.Does it sense damaged piece| Yes | Function|
 
 ## 1.2 Basic Survey and requirements
 
@@ -50,17 +49,18 @@ Step 1: Prepare a list of design constraints
 
       Table 4: Identified Constraints
 
-|Sl.No|	Constraints|
-|01|	Machine should be less weighted.|
+|Sl.No|Constraints|
+|-----|-----------|
+|01|	Machine should be less weighted|
 |02|	Machine should be in 2 feet length,1.5 feet width|
-|03|	Machine should work 2-3 hours.|
-|04|	Cost of the machine should be within Rs-4000.|
-|05|	It must be made up of non-toxic material.|
+|03|	Machine should work 2-3 hours|
+|04|	Cost of the machine should be within Rs.4000|
+|05|	It must be made up of non-toxic material|
 
 
 ## Problem Definition version 1.2 :-
 
-Design a automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs. 3000 and it should work for 2-3 hours continuously.
+Design a automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
 
 ## 1.5 Establish Functions
 
@@ -78,4 +78,4 @@ Step 1: Prepare a list of design functions
 
 ## Problem Definition version 1.3 :-
 
-Design a automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs. 3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
+Design a automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
