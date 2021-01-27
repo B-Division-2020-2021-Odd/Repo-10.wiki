@@ -43,7 +43,7 @@ Step 1: Prepare a list of design objectives
 
 Design a automatic dry sorting  machine, which is able to separate dry fruits according to their size and it should be portable and user-friendly
 
-1.4 Identify Constraints
+## 1.4 Identify Constraints
 
 Step 1: Prepare a list of design constraints
 
