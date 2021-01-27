@@ -1,8 +1,8 @@
-# Need statement
+# Need Statement
 
-A general store needs a dry fruit separating machine.According to its size and those should be filled in respective vessels
+A general store needs a dry fruit separating machine. According to its size and those should be filled in respective vessels
 
-## 1.1 Questions and answers
+## 1.1 Questions and Answers
 
 |Question such as|Answer|objective/Functions/Constraint|
 |----------------|------|------------------------------|
@@ -40,11 +40,11 @@ Step 1: Prepare a list of design objectives
 |04|	Machine should be User-friendly.|
 |05|    Machine should make it within budget|
 
-## Problem definition version 1.1 :-
+## Problem Definition version 1.1 :-
 
 Design a automatic dry sorting  machine, which is able to separate dry fruits according to their size and it should be portable and user-friendly
 
-1.4 Identify constraints
+1.4 Identify Constraints
 
 Step 1: Prepare a list of design constraints
 
@@ -58,7 +58,7 @@ Step 1: Prepare a list of design constraints
 |05|	It must be made up of non-toxic material.|
 
 
-## Problem definition version 1.2 :-
+## Problem Definition version 1.2 :-
 
 Design a automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs. 3000 and it should work for 2-3 hours continuously.
 
@@ -76,6 +76,6 @@ Step 1: Prepare a list of design functions
 |04|	Store the damaged dry fruits|
 
 
-## Problem definition version 1.3 :-
+## Problem Definition version 1.3 :-
 
 Design a automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs. 3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
