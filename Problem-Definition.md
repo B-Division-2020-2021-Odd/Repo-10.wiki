@@ -23,7 +23,7 @@ A general store needs a dry fruit separating machine. According to its size and 
 |2.|    Hyginic | The machine should be hyginic and clean|
 |3.|	Cost |	Machine should be built with minimum budget|
 |4.|	Working hour of machine |	The machine should work atleast 3-4 hours|
-|5.|	Materials to be used |	Materials used to build, must be non toxic and light weight|
+
 
 ## 1.3 Identifying Client's Objectives
 
@@ -41,7 +41,7 @@ Step 1: Prepare a list of design objectives
 
 ## Problem Definition version 1.1 :-
 
-Design a automatic dry sorting  machine, which is able to separate dry fruits according to their size and it should be portable and user-friendly
+Design a semi automatic dry sorting  machine, which is able to separate dry fruits according to their size and it should be portable and user-friendly
 
 ## 1.4 Identify Constraints
 
@@ -60,7 +60,7 @@ Step 1: Prepare a list of design constraints
 
 ## Problem Definition version 1.2 :-
 
-Design a automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
+Design a semi automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
 
 ## 1.5 Establish Functions
 
@@ -78,4 +78,4 @@ Step 1: Prepare a list of design functions
 
 ## Problem Definition version 1.3 :-
 
-Design a automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
+Design a semi automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
