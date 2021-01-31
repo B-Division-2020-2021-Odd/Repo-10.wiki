@@ -1,17 +1,17 @@
 # Need Statement
 
-A general store needs a dry fruit separating machine. According to its size and those should be filled in respective vessels
+A general store needs a pulse separating machine. According to its size and those should be filled in respective vessels
 
 ## 1.1 Questions and Answers
 
 |Question such as|Answer|objective/Functions/Constraint|
 |----------------|------|------------------------------|
-|1.What you need | Dry fruit sorting machine  | Objective |
+|1.What you need | Pulse sorting machine  | Objective |
 |2.Machine should be fixed or portable| Portable | Objective |
 |3.Should the machine be user friendly| Yes | Objective |
 |4.How much machine can cost| Try to make it within Rs 3000| Constraints |
-|5.What other features are expected| it does not make any noise | Function |
-|6.Does it sense damaged piece| Yes | Function|
+|5.What other features are expected| Does not make any noise | Function |
+|6.It separate damaged piece| Yes | Function|
 
 ## 1.2 Basic Survey and requirements
 
@@ -41,7 +41,7 @@ Step 1: Prepare a list of design objectives
 
 ## Problem Definition version 1.1 :-
 
-Design a semi automatic dry sorting  machine, which is able to separate dry fruits according to their size and it should be portable and user-friendly
+Design a semi automatic pulse sorting machine, which is able to separate pulse according to their size and it should be portable and user-friendly
 
 ## 1.4 Identify Constraints
 
@@ -55,12 +55,12 @@ Step 1: Prepare a list of design constraints
 |02|	Machine should be in 2 feet length,1.5 feet width|
 |03|	Machine should work 2-3 hours|
 |04|	Cost of the machine should be within Rs.4000|
-|05|	It must be made up of non-toxic material|
+|05|	It must be made up of light weight material|
 
 
 ## Problem Definition version 1.2 :-
 
-Design a semi automatic dry fruit sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
+Design a semi automatic pulse sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the pulse. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
 
 ## 1.5 Establish Functions
 
@@ -70,12 +70,12 @@ Step 1: Prepare a list of design functions
 
 |Sl.No|	Functions|
 |-----|----------|
-|01|	Detect the dry fruit|
-|02|    store dry fruits|
+|01|	Detect the pulse|
+|02|    store pulse|
 |03|	Indicate that process has been completed to the user|
-|04|	Store the damaged dry fruits|
+|04|	Store the damage pulse|
 
 
 ## Problem Definition version 1.3 :-
 
-Design a semi automatic dry sorting  machine, which is able to sense dry fruits according to their size and it should be portable and user-frienndly. It should be able separate the dry fruits. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
+Design a semi automatic pulse sorting  machine, which is able to sense pulse according to their size and it should be portable and user-frienndly. It should be able separate the pulse. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
