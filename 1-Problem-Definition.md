@@ -9,7 +9,7 @@ A general store needs a pulse separating machine. According to its size and thos
 |1.What you need | Pulse sorting machine  | Objective |
 |2.Machine should be fixed or portable| Portable | Objective |
 |3.Should the machine be user friendly| Yes | Objective |
-|4.How much machine can cost| Try to make it within Rs 4000| Constraints |
+|4.How much machine can cost| Try to make it within Rs 3000| Constraints |
 |5.What other features are expected| Does not make any noise | Function |
 |6.It separate damaged piece| Yes | Function|
 
@@ -54,7 +54,7 @@ Step 1: Prepare a list of design constraints
 |01|	Machine should be less weighted|
 |02|	Machine should be in 2 feet length,1.5 feet width|
 |03|	Machine should work 2-3 hours|
-|04|	Cost of the machine should be within Rs.4000|
+|04|	Cost of the machine should be within Rs.3000|
 |05|	It must be made up of light weight material|
 
 
