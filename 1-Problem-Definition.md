@@ -2,6 +2,14 @@
 
 A general store needs a pulse separating machine. According to its size and those should be filled in respective vessels
 
+### Introduction 
+
+Advance in sensing and qualifying raw materials according to surface characteristic in connection with rapid growth in computing
+the surface technology as well a considering inhancement and related component made it possible to on sorting process. 
+             The pulse sorting project based on their respective sizes involves seperation and storage process.There are different sortes 
+in industrial plants to make the work more easier.
+
+
 ## 1.1 Questions and Answers
 
 |Question such as|Answer|objective/Functions/Constraint|
