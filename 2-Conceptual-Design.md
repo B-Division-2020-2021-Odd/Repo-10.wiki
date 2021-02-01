@@ -28,7 +28,7 @@
 
 ### 2.3.2 Concept 2
 
-![IMG-20210129-WA0044](https://user-images.githubusercontent.com/77044870/106431077-9a476280-6421-11eb-9edf-5cc7901c240f.jpg)
+
 
 ### 2.3.3 Concept 3
 
