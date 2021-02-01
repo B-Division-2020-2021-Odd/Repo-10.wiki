@@ -32,4 +32,5 @@
 
 ### 2.3.3 Concept 3
 
-![IMG-20210129-WA0034](https://user-images.githubusercontent.com/77044870/106431708-84866d00-6422-11eb-8ffd-1c27a29109b4.jpeg)
+
+![IMG-20210129-WA0034 (1)](https://user-images.githubusercontent.com/77044870/106434563-936f1e80-6426-11eb-8e41-1d72b720603b.jpeg)
