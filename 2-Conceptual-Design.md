@@ -1,48 +1,33 @@
+# 2.1 Establishing Function
+
+                 Table List of all identified function
+|Sl.no| Function|
+|----|----------|
+|1| Sense pulse |
+|2| Hold the pulse|
+|3|Move the pulse|
+|4| Store pulse|
+|5| Process complition|
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+## 2.2 Function Tree
 
 ![Screenshot (6)](https://user-images.githubusercontent.com/77044870/106428183-68cc9800-641d-11eb-9906-dc68ebadb21a.png)
 
+## 2.3 Function clustering
+
 ![Screenshot (8)](https://user-images.githubusercontent.com/77044870/106429310-1ee4b180-641f-11eb-88d4-33a87311f6d5.png)
+
+## 2.3 Concept Generation
+
+### 2.3.1 Concept 1
 
 ![IMG-20210130-WA0007](https://user-images.githubusercontent.com/77044870/106430737-142b1c00-6421-11eb-9eea-3b39c23fcb5b.jpg)
 
+### 2.3.2 Concept 2
+
 ![IMG-20210129-WA0044](https://user-images.githubusercontent.com/77044870/106431077-9a476280-6421-11eb-9edf-5cc7901c240f.jpg)
 
+### 2.3.3 Concept 3
 
 ![IMG-20210129-WA0034](https://user-images.githubusercontent.com/77044870/106431708-84866d00-6422-11eb-8ffd-1c27a29109b4.jpeg)
