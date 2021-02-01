@@ -55,7 +55,7 @@ Step 1: Prepare a list of design constraints
 |02|	Machine should be in 2 feet length,1.5 feet width|
 |03|	Machine should work 2-3 hours|
 |04|	Cost of the machine should be within Rs.3000|
-|05|	It must be made up of light weight material|
+
 
 
 ## Problem Definition version 1.2 :-
