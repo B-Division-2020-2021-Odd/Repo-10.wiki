@@ -17,9 +17,14 @@ in industrial plants to make the work more easier.
 |1.What you need | Pulse sorting machine  | Objective |
 |2.Machine should be fixed or portable| Portable | Objective |
 |3.Should the machine be user friendly| Yes | Objective |
-|4.How much machine can cost| Try to make it within Rs 3000| Constraints |
+|4.How much machine can cost| Try to make it within Rs. 3000| Constraints |
 |5.What other features are expected| Does not make any noise | Function |
 |6.It separate damaged piece| Yes | Function|
+|7.the machine should be sorted according to its size | Yes |function|
+|8.Sorted pulses should be kept in container | Yes  |Function|
+|9.Indicate after process completion | Yes |Function|
+|10.Machine should be of 2 feet | Yes | Constraints |
+|11.It should have to sort 250g once | Yes | Constrains |
 
 ## 1.2 Basic Survey and requirements
 
@@ -59,7 +64,7 @@ Step 1: Prepare a list of design constraints
 
 |Sl.No|Constraints|
 |-----|-----------|
-|01|	Machine should be less weighted|
+|01|	Machine should be of 5-6kg|
 |02|	Machine should be in 2 feet length,1.5 feet width|
 |03|	Machine should work 2-3 hours|
 |04|	Cost of the machine should be within Rs.3000|
@@ -79,7 +84,7 @@ Step 1: Prepare a list of design functions
 |Sl.No|	Functions|
 |-----|----------|
 |01|	Detect the pulse|
-|02|    store pulse|
+|02|    store sorted pulse|
 |03|	Indicate that process has been completed to the user|
 |04|	Store the damage pulse|
 
