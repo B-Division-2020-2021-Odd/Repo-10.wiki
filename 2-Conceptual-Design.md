@@ -21,17 +21,23 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/77044870/106429310-1ee4b180-641f-11eb-88d4-33a87311f6d5.png)
 
 
-## 2.3 Concept Generation
+## sub system unit
+### 1.Pulse holding unit
+### 2.Pulse sorting unit
+### 3.Interface unit
 
-### 2.3.1 Concept 1
+
+## 2.5 Concept Generation
+
+### 2.5.1 Concept 1
 
 ![IMG-20210130-WA0007](https://user-images.githubusercontent.com/77044870/106430737-142b1c00-6421-11eb-9eea-3b39c23fcb5b.jpg)
 
-### 2.3.2 Concept 2
+### 2.5.2 Concept 2
 
 ![IMG_20210201_140929](https://user-images.githubusercontent.com/77044870/106434805-e0eb8b80-6426-11eb-983a-21ad962a6acf.jpg)
 
-### 2.3.3 Concept 3
+### 2.5.3 Concept 3
 
 
 ![IMG-20210129-WA0034 (1)](https://user-images.githubusercontent.com/77044870/106434563-936f1e80-6426-11eb-8e41-1d72b720603b.jpeg)
