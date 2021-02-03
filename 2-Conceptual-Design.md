@@ -20,6 +20,7 @@
 
 ![Screenshot (8)](https://user-images.githubusercontent.com/77044870/106429310-1ee4b180-641f-11eb-88d4-33a87311f6d5.png)
 
+
 ## 2.3 Concept Generation
 
 ### 2.3.1 Concept 1
@@ -34,3 +35,5 @@
 
 
 ![IMG-20210129-WA0034 (1)](https://user-images.githubusercontent.com/77044870/106434563-936f1e80-6426-11eb-8e41-1d72b720603b.jpeg)
+
+
