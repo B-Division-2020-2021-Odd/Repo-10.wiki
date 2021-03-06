@@ -1,12 +1,12 @@
 # Need Statement
 
-A general store needs a pulse separating machine. According to its size and those should be filled in respective vessels
+A small scale industry needs a blocks sorting machine to separate the blocks according to its size to make toys,because of increasing demand , the owner wishes to go for automatic blocks sorting machine.
 
 ### Introduction 
 
 Advance in sensing and qualifying raw materials according to surface characteristic in connection with rapid growth in computing
-the surface technology as well a considering inhancement and related component made it possible to on sorting process. 
-             The pulse sorting project based on their respective sizes involves seperation and storage process.There are different sortes 
+the surface technology as well a considering enhancement and related component made it possible to on sorting process. 
+             The blocks sorting project based on their respective sizes involves separation and storage process.There are different sorts 
 in industrial plants to make the work more easier.
 
 
@@ -14,28 +14,29 @@ in industrial plants to make the work more easier.
 
 |Question such as|Answer|objective/Functions/Constraint|
 |----------------|------|------------------------------|
-|1.What you need | Pulse sorting machine  | Objective |
-|2.Machine should be fixed or portable| Portable | Objective |
-|3.Should the machine be user friendly| Yes | Objective |
-|4.How much machine can cost| Try to make it within Rs. 3000| Constraints |
-|5.What other features are expected| Does not make any noise | Function |
-|6.It separate damaged piece| Yes | Function|
-|7.the machine should be sorted according to its size | Yes |function|
-|8.Sorted pulses should be kept in container | Yes  |Function|
-|9.Indicate after process completion | Yes |Function|
-|10.Machine should be of 2 feet | Yes | Constraints |
-|11.It should have to sort 250g once | Yes | Constrains |
+|1.Should the machine be  semi-automatic or manual? | the machine should be automatic  | Objective |
+|2.Machine should be fixed or portable| fixed | Objective |
+|3.What should be size of the blocks used | 5cm-10cm| Constraints |
+|4.How much machine can cost|  within Rs. 3000| Constraints |
+|5.What should be the maximum weight of machine|less than 3 kg | constraints |
+|6.What should be size of the machine?| 1ftx.5ft | Constraints|
+|7.How many blocks must be separated per minute? | 5 |Constraints|
+|8.Should the machine be user friendly? | Yes  |Objective|
+|9.Indicate after process completion  | Yes |Function|
+|10.Does it separates the damaged blocks? | no | Function|
+|11.Does it sort the damaged block?|No|objectives|
+
 
 ## 1.2 Basic Survey and requirements
 
               Table 2: Observation from a literature survey
 
-|Sl.No|	Observation from Surveys | Requirements |
+|SR.No|	Observation from Surveys | Requirements |
 |-----|--------------------------|--------------|
-|1.|	Weight of Machine |	It should be easy to carry and transportable|
-|2.|    Hyginic | The machine should be hyginic and clean|
+|1.|	Weight of Machine |	its should be fixed |
+|2.|    No. of operations | The machine should work fine for at least 10-20 attempts |
 |3.|	Cost |	Machine should be built with minimum budget|
-|4.|	Working hour of machine |	The machine should work atleast 3-4 hours|
+|4.|	no. of blocks to be sorted|5 blocks per minute|
 
 
 ## 1.3 Identifying Client's Objectives
@@ -44,13 +45,12 @@ Step 1: Prepare a list of design objectives
 
           Table 3: Objectives identified
 
-|Sl.No|	Objectives |
+|SR.No|	Objectives |
 |-----|------------|
-|01|	Machine should be Semi-automatic.|
-|02|	Machine should be portable.|
-|03|	Machine should be hygienic.|
-|04|	Machine should be User-friendly.|
-|05|    Machine should make it within budget|
+|01|	Machine should be semi-automatic.|
+|02|	Machine should  not be portable.|
+|03|	Machine should be User-friendly.|
+|04|    Machine won't sort the damaged blocks|
 
 ## Problem Definition version 1.1 :-
 
@@ -62,18 +62,20 @@ Step 1: Prepare a list of design constraints
 
       Table 4: Identified Constraints
 
-|Sl.No|Constraints|
+|SR.No|Constraints|
 |-----|-----------|
-|01|	Machine should be of 5-6kg|
-|02|	Machine should be in 2 feet length,1.5 feet width|
-|03|	Machine should work 2-3 hours|
-|04|	Cost of the machine should be within Rs.3000|
+|01|	Size of the blocks must be of 5 to 10cm|
+|02|	The cost of the machine should be less than 3000rs|
+|03|	The weight of the machine should be less than 3kg|
+|04|	The size of the machine should be 1ftx0.5ft|
+|05|    At least 5 blocks per minute|
+
 
 
 
 ## Problem Definition version 1.2 :-
 
-Design a semi automatic pulse sorting machine, which is able to do accurate and hygienic process, it should be portable and user friendly,should be able sense the pulse. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.
+ Design a semi-automatic block sorting machine .The machine should be able to sort 5 blocks per  minute budget should not exceed rs3000 .The size of the machine should be 5-10cm,the weight of machine should be less than 3kg. 
 
 ## 1.5 Establish Functions
 
@@ -81,14 +83,12 @@ Step 1: Prepare a list of design functions
 
           Table 5: Identified Functions
 
-|Sl.No|	Functions|
+|SR.No|	Functions|
 |-----|----------|
-|01|	Detect the pulse|
-|02|    store sorted pulse|
-|03|	Indicate that process has been completed to the user|
-|04|	Store the damage pulse|
+|01|	Indicate that process has been completed to the user|
+|02|	The damaged blocks are not sorted|
 
 
 ## Problem Definition version 1.3 :-
 
-Design a semi automatic pulse sorting  machine, which is able to sense pulse according to their size and it should be portable and user-frienndly. It should be able separate the pulse. Budget to build should not exceed Rs.3000 and it should work for 2-3 hours continuously.Machine should be hyginic and clean.
+Design a semi automatic pulse sorting  machine, which is able to sen
