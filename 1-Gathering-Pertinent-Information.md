@@ -9,3 +9,15 @@
 
 
 ### Components required for building a color sorting machine
+
+
+
+
+
+
+
+
+
+https://www.youtube.com/watch?v=-SVn6lxjBEo
+
+
