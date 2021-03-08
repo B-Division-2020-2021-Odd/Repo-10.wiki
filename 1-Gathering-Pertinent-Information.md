@@ -10,6 +10,7 @@
 
 ### Components required for building a color sorting machine
 
+![MORFO 1](https://user-images.githubusercontent.com/77371492/110312858-a7143300-802b-11eb-9a8f-c85e2d5d2fed.jpg)
 
 
 
