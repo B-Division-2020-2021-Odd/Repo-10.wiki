@@ -3,11 +3,11 @@
                  Table List of all identified function
 |Sl.no| Function|
 |----|----------|
-|1| Sense pulse |
-|2| Hold the pulse|
-|3|Move the pulse|
-|4| Store pulse|
-|5| Process complition|
+|1| Move blocks |
+|2| Sense blocks|
+|3|Sort blocks|
+|4| Store Blocks|
+|5| Process completion|
 
 
 
