@@ -3,4 +3,3 @@
 ###
 
 ### Circuit Diagram
-![IMG-20210301-WA0002__01 1](https://user-images.githubusercontent.com/77371492/109475232-749e8f00-7a9b-11eb-9b44-1c2832a1175d.jpg)
