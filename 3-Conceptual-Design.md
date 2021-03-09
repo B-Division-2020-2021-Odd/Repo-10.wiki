@@ -22,9 +22,9 @@
 
 
 ## 2.4sub system unit
-### 1.Pulse holding unit
-### 2.Pulse sorting unit
-### 3.Interface unit
+### 1.Handle blocks unit
+### 2.separate blocks unit
+### 3.Indication unit
 
 
 ## 2.5 Concept Generation
