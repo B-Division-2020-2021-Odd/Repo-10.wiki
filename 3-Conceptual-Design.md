@@ -14,7 +14,7 @@
 
 ## 2.2 Function Tree
 
-![Screenshot (6)](https://user-images.githubusercontent.com/77044870/106428183-68cc9800-641d-11eb-9906-dc68ebadb21a.png)
+![Screenshot (260)](https://user-images.githubusercontent.com/78462128/110571617-cf13ab80-817d-11eb-99c9-caf0e1b4c434.png)
 
 ## 2.3 Function clustering
 
