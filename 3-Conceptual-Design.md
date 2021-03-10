@@ -18,7 +18,7 @@
 
 ## 2.3 Function clustering
 
-![Screenshot (8)](https://user-images.githubusercontent.com/77044870/106429310-1ee4b180-641f-11eb-88d4-33a87311f6d5.png)
+![Screenshot (263)](https://user-images.githubusercontent.com/78462128/110571735-0aae7580-817e-11eb-9c30-295e5ca76dcc.png)
 
 
 ## 2.4sub system unit
