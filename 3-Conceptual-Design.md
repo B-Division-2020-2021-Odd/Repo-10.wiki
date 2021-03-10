@@ -35,7 +35,7 @@
 
 ### 2.5.2 Concept 2
 
-
+![IMG-20210309-WA0006](https://user-images.githubusercontent.com/78462128/110572620-d045d800-817f-11eb-8451-ef717a99240c.jpg)
 
 ### 2.5.3 Concept 3
 
