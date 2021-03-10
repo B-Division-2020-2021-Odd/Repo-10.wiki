@@ -4,3 +4,6 @@
 
 ### Circuit Diagram
 ![Screenshot (11)](https://user-images.githubusercontent.com/77044870/110483071-365a2e80-809e-11eb-81e7-c627e4bbd4c8.png)
+
+
+### Flow chart
