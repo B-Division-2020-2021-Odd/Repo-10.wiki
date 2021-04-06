@@ -1,5 +1,7 @@
 ### Need Statement
-1 A small scale industry needs a blocks sorting machine to separate the blocks according to its size to make toys,because of increasing demand and the ownwer 
+1 A small scale industry needs a blocks sorting machine to separate the blocks according to its size to make toys, because of increasing demand and the owner  
+
+
 2 wishes to go for automatic blocks sorting machine.
 
 
