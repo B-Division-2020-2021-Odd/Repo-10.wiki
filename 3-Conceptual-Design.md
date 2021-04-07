@@ -39,8 +39,7 @@
 
 ### 2.5.3 Concept 3
 
-
-![IMG-20210129-WA0034 (1)](https://user-images.githubusercontent.com/77044870/106434563-936f1e80-6426-11eb-8e41-1d72b720603b.jpeg)
+![Screenshot (51)](https://user-images.githubusercontent.com/77044870/113906795-7be74580-9789-11eb-8d65-23d03b586e28.png)
 
 ### 2.5.3 Concept 4
 ![IMG-20210227-WA0014 1](https://user-images.githubusercontent.com/77044870/109462580-90148600-7a18-11eb-9454-359578028250.jpg)
