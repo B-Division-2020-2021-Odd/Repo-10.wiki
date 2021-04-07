@@ -91,4 +91,4 @@ Step 1: Prepare a list of design functions
 
 ## Problem Definition version 1.3 :-
 
-Design a semi automatic blocks sorting  machine, which is able to sense the blocks.The machine should be fixed at a position (not potable),the machine should be user friendly.The size of the blocks used must be 5cm to 10cm, the cost of the machine should be less than 3000,the maximum weight of the machine should be less than 2 kg.The size of the machine should be 1 ft x 0.5 ft.It should separate minimum 5 blocks per min.There should be indication after completion of the process.
+Design a semi automatic blocks sorting  machine, which is able to sense the blocks.The machine should be fixed at a position (not potable),the machine should be user friendly.The size of the blocks used must be 5cm to 10cm, the cost of the machine should be less than 3000,the maximum weight of the machine should be less than 2 kg.The size of the machine should be 1.5 ft x 1 ft.It should separate minimum 5 blocks per min.There should be indication after completion of the process.
